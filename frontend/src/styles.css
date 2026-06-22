@@ -1,0 +1,694 @@
+/* ===== GLOBAL ===== */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI',sans-serif;
+}
+
+body{
+  background:#f4f7fc;
+  color:#1e293b;
+}
+
+a{
+  text-decoration:none;
+}
+
+/* ===== NAVBAR ===== */
+
+.navbar{
+  height:75px;
+  background:linear-gradient(
+    135deg,
+    #2563eb,
+    #4f46e5
+  );
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  padding:0 40px;
+
+  box-shadow:
+  0 4px 12px rgba(0,0,0,.15);
+}
+
+.logo{
+  color:white;
+  font-size:28px;
+  font-weight:bold;
+}
+
+.nav-links{
+  display:flex;
+  gap:25px;
+}
+
+.nav-links a{
+  color:white;
+  font-weight:500;
+  transition:.3s;
+}
+
+.nav-links a:hover{
+  color:#facc15;
+}
+
+/* ===== HOME PAGE ===== */
+
+.hero{
+  text-align:center;
+  padding-top:120px;
+}
+
+.hero h1{
+  font-size:70px;
+  color:#2563eb;
+}
+
+.hero h2{
+  margin-top:15px;
+  font-size:35px;
+}
+
+.hero p{
+  width:700px;
+  margin:25px auto;
+  color:#64748b;
+  font-size:18px;
+}
+
+.hero button{
+  padding:15px 30px;
+
+  border:none;
+  border-radius:10px;
+
+  background:#2563eb;
+  color:white;
+
+  font-size:18px;
+
+  cursor:pointer;
+}
+
+.hero button:hover{
+  background:#1d4ed8;
+}
+
+/* ===== LOGIN & REGISTER ===== */
+
+.form-container{
+
+  width:420px;
+
+  margin:80px auto;
+
+  background:white;
+
+  padding:35px;
+
+  border-radius:15px;
+
+  box-shadow:
+  0 4px 15px rgba(0,0,0,.1);
+}
+
+.form-container h2{
+  text-align:center;
+  margin-bottom:25px;
+}
+
+.form-container input{
+
+  width:100%;
+
+  padding:12px;
+
+  margin-bottom:15px;
+
+  border:1px solid #ddd;
+
+  border-radius:8px;
+}
+
+.form-container button{
+
+  width:100%;
+
+  padding:12px;
+
+  background:#2563eb;
+
+  color:white;
+
+  border:none;
+
+  border-radius:8px;
+
+  cursor:pointer;
+}
+
+/* ===== DASHBOARD ===== */
+
+.dashboard{
+  padding:40px;
+}
+
+.cards{
+  display:flex;
+  gap:25px;
+  flex-wrap:wrap;
+  margin-top:25px;
+}
+
+.card{
+  width:250px;
+
+  background:white;
+
+  padding:25px;
+
+  border-radius:15px;
+
+  text-align:center;
+
+  box-shadow:
+  0 3px 12px rgba(0,0,0,.08);
+}
+
+.card h3{
+  color:#64748b;
+}
+
+.card h1{
+  margin-top:10px;
+  color:#2563eb;
+}
+
+/* ===== SIDEBAR ===== */
+
+.sidebar{
+
+  width:240px;
+
+  min-height:100vh;
+
+  background:#1e293b;
+
+  padding:25px;
+}
+
+.sidebar h2{
+  color:white;
+  margin-bottom:30px;
+}
+
+.sidebar a{
+  display:block;
+  color:white;
+  margin:15px 0;
+}
+
+.sidebar a:hover{
+  color:#facc15;
+}
+
+/* ===== RESUME ANALYZER ===== */
+
+.resume-page{
+
+  padding:40px;
+}
+
+.resume-page input{
+
+  margin-top:20px;
+}
+
+.resume-page button{
+
+  margin-top:15px;
+
+  padding:12px 25px;
+
+  border:none;
+
+  background:#2563eb;
+
+  color:white;
+
+  border-radius:8px;
+
+  cursor:pointer;
+}
+
+/* ===== JOB MATCHER ===== */
+
+.job-page{
+  padding:40px;
+}
+
+.job-page textarea{
+
+  width:100%;
+
+  height:200px;
+
+  margin-top:20px;
+
+  padding:15px;
+
+  border-radius:10px;
+}
+
+.job-page button{
+
+  margin-top:15px;
+
+  padding:12px 25px;
+
+  border:none;
+
+  background:#2563eb;
+
+  color:white;
+
+  border-radius:8px;
+}
+
+/* ===== ROADMAP ===== */
+
+.roadmap-page{
+  padding:40px;
+}
+
+.roadmap-page input{
+
+  width:350px;
+
+  padding:12px;
+
+  margin-top:20px;
+}
+
+.roadmap-page button{
+
+  margin-left:10px;
+
+  padding:12px 25px;
+
+  background:#2563eb;
+
+  color:white;
+
+  border:none;
+
+  border-radius:8px;
+}
+
+/* ===== INTERVIEW ===== */
+
+.interview-page{
+  padding:40px;
+}
+
+.interview-page textarea{
+
+  width:100%;
+
+  height:180px;
+
+  padding:15px;
+
+  margin-top:20px;
+
+  border-radius:10px;
+}
+
+.interview-page button{
+
+  margin-top:15px;
+
+  padding:12px 25px;
+
+  background:#2563eb;
+
+  color:white;
+
+  border:none;
+
+  border-radius:8px;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media(max-width:768px){
+
+  .navbar{
+    flex-direction:column;
+    height:auto;
+    padding:20px;
+  }
+
+  .nav-links{
+    flex-wrap:wrap;
+    justify-content:center;
+    margin-top:15px;
+  }
+
+  .hero h1{
+    font-size:45px;
+  }
+
+  .hero p{
+    width:90%;
+  }
+
+  .form-container{
+    width:90%;
+  }
+
+  .cards{
+    flex-direction:column;
+    align-items:center;
+  }
+}
+/* HERO SECTION */
+
+.hero{
+  height:85vh;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  text-align:center;
+
+  background:
+  linear-gradient(
+    135deg,
+    #2563eb,
+    #4f46e5
+  );
+
+  color:white;
+}
+
+.hero-content{
+  width:800px;
+}
+
+.hero h1{
+  font-size:70px;
+  margin-bottom:20px;
+}
+
+.hero h2{
+  font-size:35px;
+  margin-bottom:20px;
+}
+
+.hero p{
+  font-size:20px;
+  line-height:1.8;
+}
+
+.hero-buttons{
+  margin-top:35px;
+}
+
+.primary-btn{
+  background:white;
+  color:#2563eb;
+
+  border:none;
+
+  padding:15px 30px;
+
+  border-radius:10px;
+
+  font-size:18px;
+
+  margin-right:15px;
+
+  cursor:pointer;
+}
+
+.secondary-btn{
+  background:transparent;
+
+  color:white;
+
+  border:2px solid white;
+
+  padding:15px 30px;
+
+  border-radius:10px;
+
+  font-size:18px;
+
+  cursor:pointer;
+}
+
+/* FEATURES */
+
+.features{
+  padding:80px 50px;
+  text-align:center;
+}
+
+.features h2{
+  font-size:40px;
+  color:#2563eb;
+  margin-bottom:50px;
+}
+
+.feature-cards{
+
+  display:grid;
+
+  grid-template-columns:
+  repeat(auto-fit,minmax(250px,1fr));
+
+  gap:25px;
+}
+
+.feature-card{
+
+  background:white;
+
+  padding:30px;
+
+  border-radius:20px;
+
+  box-shadow:
+  0 5px 15px rgba(0,0,0,.1);
+
+  transition:.3s;
+}
+
+.feature-card:hover{
+
+  transform:
+  translateY(-8px);
+}
+
+.feature-card h3{
+  margin-bottom:15px;
+  color:#234;
+}
+
+.feature-card p{
+  color:#64748b;
+  line-height:1.6;
+}
+
+/* ========================= */
+/* NAVBAR */
+/* ========================= */
+
+.navbar{
+  height:80px;
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  padding:0 50px;
+
+  background:white;
+
+  box-shadow:
+  0 4px 12px rgba(0,0,0,.08);
+
+  position:sticky;
+  top:0;
+  z-index:1000;
+}
+
+.logo{
+  font-size:28px;
+  font-weight:700;
+  color:#2563eb;
+}
+
+.nav-links{
+  display:flex;
+  gap:25px;
+}
+
+.nav-links a{
+
+  text-decoration:none;
+
+  color:#334155;
+
+  font-weight:500;
+
+  transition:.3s;
+}
+
+.nav-links a:hover{
+  color:#2563eb;
+}
+
+.nav-buttons{
+  display:flex;
+  gap:15px;
+}
+
+.login-btn{
+
+  padding:10px 20px;
+
+  border:2px solid #2563eb;
+
+  border-radius:10px;
+
+  text-decoration:none;
+
+  color:#2563eb;
+
+  font-weight:600;
+
+  transition:.3s;
+}
+
+.login-btn:hover{
+  background:#2563eb;
+  color:white;
+}
+
+.register-btn{
+
+  padding:10px 20px;
+
+  background:#2563eb;
+
+  border-radius:10px;
+
+  text-decoration:none;
+
+  color:white;
+
+  font-weight:600;
+
+  transition:.3s;
+}
+
+.register-btn:hover{
+  background:#1d4ed8;
+}
+/* ========================= */
+/* RESUME ANALYZER */
+/* ========================= */
+
+.resume-card{
+
+  background:white;
+
+  padding:30px;
+
+  border-radius:20px;
+
+  text-align:center;
+
+  box-shadow:
+  0 5px 15px rgba(0,0,0,.08);
+
+  max-width:700px;
+
+  margin:auto;
+}
+
+.resume-card h2{
+  margin-bottom:20px;
+}
+
+.resume-card input{
+  margin-top:15px;
+}
+
+.analyze-btn{
+
+  display:block;
+
+  margin:25px auto;
+
+  background:#2563eb;
+
+  color:white;
+
+  border:none;
+
+  padding:12px 25px;
+
+  border-radius:10px;
+
+  cursor:pointer;
+}
+
+.analysis-container{
+
+  margin-top:40px;
+
+  display:grid;
+
+  grid-template-columns:
+  repeat(auto-fit,minmax(250px,1fr));
+
+  gap:20px;
+}
+
+.analysis-card{
+
+  background:white;
+
+  padding:25px;
+
+  border-radius:20px;
+
+  box-shadow:
+  0 5px 15px rgba(0,0,0,.08);
+}
+
+.analysis-card h3{
+  color:#2563eb;
+  margin-bottom:15px;
+}
+
+.analysis-card h1{
+  color:#16a34a;
+}
+
+.analysis-card ul{
+  padding-left:20px;
+}
+
+.analysis-card li{
+  margin:8px 0;
+}
